@@ -1,0 +1,6 @@
+cloud_id            = ""
+folder_id           = ""
+zone                = "ru-central1-a"
+ssh_user            = "ubuntu"
+ssh_public_key_path = "~/.ssh/id_rsa.pub"
+yc_token = ""
